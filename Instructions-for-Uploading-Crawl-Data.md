@@ -40,5 +40,3 @@ No crawl CSVs found | crawl-data/ is empty, so nothing was changed.
 ... is a raw CSV and is ignored (when running npm run dev) | A CSV is sitting in public/. Move it to crawl-data/.
 missing expected column(s) | The CSV is missing a column the dashboard needs. Re-export it from the sheet.
 no built-in zstd | Your Node is older than 22.15. It still works, but the files are about 2x larger. Please upgrade Node.
-
-</body></html>Once you have post-processed the data from a crawl, you must add it to the UI repository for it to be displayed.
